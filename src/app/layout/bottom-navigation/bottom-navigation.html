@@ -1,0 +1,12 @@
+<nav class="bottom-navigation d-md-none border-top bg-white">
+  @for (link of links; track link.path) {
+    <a
+      class="bottom-navigation__link"
+      routerLinkActive="active"
+      [routerLink]="link.path"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >
+      {{ link.label }}
+    </a>
+  }
+</nav>

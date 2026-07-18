@@ -1,0 +1,13 @@
+<div class="app-shell" [attr.data-supabase-ready]="supabaseReady">
+  <app-header />
+
+  <div class="app-body">
+    <app-sidebar />
+
+    <main class="app-content">
+      <router-outlet />
+    </main>
+  </div>
+
+  <app-bottom-navigation />
+</div>
